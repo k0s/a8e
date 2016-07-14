@@ -7,7 +7,7 @@ try:
 except IOError:
     description = None
 
-version = '0.0'
+version = '0.1'
 
 deps = []
 
